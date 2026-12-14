@@ -1,0 +1,38 @@
+
+{
+    "IndentSize": 4,
+    "IndentWithTabs": false,
+    "AttributesTolerance": 2,
+    "KeepFirstAttributeOnSameLine": false,
+    "MaxAttributesPerLine": 1,
+    "MaxAttributeCharactersPerLine": 0,
+    "AttributeIndentationStyle": 1,
+    "EnableAttributeReordering": true,
+    "OrderAttributesByName": true,
+    "AttributeOrderingRuleGroups": [
+        "x:Class",
+        "xmlns, xmlns:x",
+        "xmlns:*",
+        "x:Key, Key, x:Name, Name",
+        "Grid.Row, Grid.RowSpan, Grid.Column, Grid.ColumnSpan",
+        "Canvas.Left, Canvas.Top, Canvas.Right, Canvas.Bottom",
+        "Width, Height, MinWidth, MinHeight, MaxWidth, MaxHeight",
+        "Margin, Padding",
+        "HorizontalAlignment, VerticalAlignment",
+        "HorizontalContentAlignment, VerticalContentAlignment",
+        "Content, Text, Header, ItemsSource",
+        "Command, CommandParameter",
+        "Style, Template",
+        "*:*, *"
+    ],
+    "PutEndingBracketOnNewLine": false,
+    "RemoveEndingTagOfEmptyElement": true,
+    "SpaceBeforeClosingSlash": true,
+    "ReorderGridChildren": false,
+    "ReorderCanvasChildren": false,
+    "ReorderSetters": 0,
+    "ReorderVSM": 0,
+    "FormatMarkupExtension": true,
+    "NoNewLineMarkupExtensions": "x:Bind, Binding",
+    "FormatOnSave": true
+}
